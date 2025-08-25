@@ -1,0 +1,17 @@
+# Python venv & cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Data (optional – wenn du nicht alle CSVs teilen willst)
+data/raw/
